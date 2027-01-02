@@ -196867,3 +196867,14 @@ nhungttc1407/DicomViewer
 jonmason/poky
 Hoshikawa-Kaguya/Inver
 redbricksoftware/eval-svc-ui
+YuqiGuo105/portfolio-ai-platform
+willardguillermo/boticompara
+can-apps/can-talk
+ChenYilong/CYLSearchViewController
+andreigrob/ClaudeRuby
+ledgerchatapp/Ledger-Chat
+Alhkxsj/mesa-virtio
+lstbob/courses
+Marve018/shelter
+cannoi/app-builder-pi-solohost
+SanGibb/Reading-List
